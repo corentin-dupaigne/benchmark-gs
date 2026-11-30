@@ -1,0 +1,45 @@
+# Données (téléchargées / converties) — jamais versionnées
+data/
+benchmark-data/
+raw/
+*_x4/
+*.7z
+*.7z.part
+*.JPG
+*.jpg
+*.png
+
+# Sorties d'entraînement / d'évaluation
+runs/
+outputs/
+logs/
+tensorboard/
+checkpoint-*/
+*.pth
+*.pt
+*.ckpt
+output.zip
+predictions-*.tar.gz
+*.tar.gz
+
+# Géométrie générée (nuages, maillages, profondeurs)
+*.ply
+*.npz
+*.npy
+*.vram.csv
+
+# Outils compilés
+tools/
+build/
+
+# Python / éditeurs
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Les listes de split, elles, SONT versionnées
+!splits/**/*.txt
