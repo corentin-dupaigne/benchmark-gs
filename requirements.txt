@@ -1,0 +1,31 @@
+# Environnement Python « orchestrateur » (venv ~/nb, Python 3.10.12) — versions exactes (pip freeze du 2026-11-26).
+# Dépendance directe : nerfbaselines==1.2.12 (le reste en découle ; numpy/pillow servent aussi à scripts/prepare_eth3d.py).
+# Les méthodes (gaussian-splatting, …) ont chacune leur env conda créé par `nerfbaselines install --backend conda`.
+
+absl-py==2.5.1
+click==8.5.1
+contourpy==1.3.2
+cycler==0.12.1
+fonttools==4.65.0
+grpcio==1.85.4
+kiwisolver==1.5.1
+Markdown==3.10.3
+MarkupSafe==3.0.4
+matplotlib==3.10.9
+nerfbaselines==1.2.12
+numpy==1.26.4
+opencv-python==4.11.0.86
+packaging==26.4
+pillow==12.3.0
+plyfile==1.1.3
+protobuf==7.36.2
+pyparsing==3.3.3
+python-dateutil==3.0.0
+scipy==1.15.3
+six==1.17.0
+tensorboard==2.21.0
+tensorboard-data-server==0.7.2
+tqdm==4.70.1
+typing_extensions==4.16.0
+tzdata==2026.6
+Werkzeug==3.1.9
