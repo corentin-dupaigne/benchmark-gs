@@ -139,20 +139,6 @@ scripts/run_with_vram.sh ~/runs/logs/${S}_x4-$M \
 #  -> ~/runs/logs/${S}_x4-$M.summary.txt     (VRAM pic − base, temps wall)
 ```
 
-## Résultats
-
-### office ×4 — 3DGS (`gaussian-splatting`, 30k itérations, défauts, pilote NVIDIA 581.29)
-
-| PSNR | SSIM | LPIPS | entraînement | VRAM pic | gaussiennes |
-|---|---|---|---|---|---|
-| 17,41 | 0,827 | 0,371 | 1833 s (30,6 min) | ~3,8 Go | 686 072 |
-
-PSNR train ≈ 41,5 vs test 17,4 : sur-apprentissage en vues éparses (22 vues espacées, 3 461 points SfM, murs sans texture),
-plus des variations d'exposition entre photos. Sur ETH3D office, le benchmark mesure donc surtout la robustesse aux vues éparses.
-
-Les autres runs seront faits avec le pilote 610.88 (mis à jour par Windows Update) : effet attendu négligeable sur les métriques,
-possible sur les temps.
-
 ## Contenu du dépôt
 
 ```
